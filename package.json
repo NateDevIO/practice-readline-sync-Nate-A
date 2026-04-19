@@ -1,0 +1,24 @@
+{
+  "name": "practice-readline-sync-nate-a",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NateDevIO/practice-readline-sync-Nate-A.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NateDevIO/practice-readline-sync-Nate-A/issues"
+  },
+  "homepage": "https://github.com/NateDevIO/practice-readline-sync-Nate-A#readme",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
